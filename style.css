@@ -583,6 +583,12 @@ ul{
         width: 100%;
     }
 
+    .imagen-qr img,
+    .imagen-terminal img {
+        max-width: 100%;
+        height: auto;
+    }
+
     .cobro-qr, .imagen-qr{
         order: -1;
     }
