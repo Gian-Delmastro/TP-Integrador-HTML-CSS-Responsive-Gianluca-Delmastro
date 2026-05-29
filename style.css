@@ -1,0 +1,637 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pacifico&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css');
+
+:root{
+    --font-principal: "Inter", Arial, Helvetica, sans-serif;
+    --color-blanco: #ffffff;
+    --color-violeta: #652bdf; 
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: var(--font-principal);
+    background-color: #fcfbff;
+    
+}
+
+/*----------------------------------------------HEADER--------------------------------------------------------*/
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1001;
+    background: white;
+}
+
+.header-mobile-container{
+    display: none;
+}
+
+.header-desktop-container{
+    border-bottom: 1px solid #e7eaed;
+}
+
+.header-desktop{
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    
+    padding: 16px;
+    
+}
+
+.header-izq{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+}
+
+.botones-header-izq{
+    display: flex;
+    align-items:  center;
+    border-right: 1px solid #BEBEBE;
+    padding-right: 10px;
+    margin-right: 12px;
+}
+
+.botones-header-izq button{
+    font-size: 14px;
+    color: #2B2B2B;
+    margin: 0px 4px;
+    padding: 6px 24px;
+    align-items: center;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    min-height: 41px;
+    border: transparent;
+    background-color: transparent;
+
+    transition: 0.35s;
+}
+
+.botones-header-izq button:hover{
+    background-color: #ede4ff;
+}
+
+
+.botones-header-der{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    padding-right: 16px;
+}
+
+.boton-espacio button{
+    border: 1px solid var(--color-violeta);
+    border-radius: 50px;
+    color: var(--color-violeta);
+    background-color: var(--color-blanco);
+
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0px 4px;
+    padding: 6px 32px;
+    min-height: 41px;;
+
+    transition: 0.35s;
+}
+
+.boton-entrar button{
+    border: 1px solid var(--color-violeta);
+    border-radius: 50px;
+    color: var(--color-blanco);
+    background-color: var(--color-violeta);
+
+    font-size: 14px;
+    font-weight: 700;
+    justify-content: center;
+    margin: 0px 4px;
+    padding: 6px 32px;
+    min-height: 41px;
+
+    transition: 0.35s;
+}
+
+.boton-espacio button:hover,
+.boton-entrar button:hover{
+    background-color: #ede4ff;
+    color: #2B2B2B;
+}
+
+header button{
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+
+
+
+/*-------------------------------MAIN-----SECCION-VUELO-DE-TU-NEGOCIO---------------------------------*/
+
+main{
+    padding-top: 80px;
+}
+
+.titulo-bienvenida h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #2b2b2b;
+
+    margin-bottom: 80px;
+}
+
+.cartas-beneficios-container{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 60px;
+    
+}
+
+.cartas-beneficios{
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+
+    margin: 0 auto;
+    max-width: 1022px;
+    padding: 0;
+    width: 100%;
+    width: 940px;
+
+    align-items: stretch;
+    justify-content: center;
+
+    background-color: #fcfbff;
+}
+
+.cartas-beneficios h2{
+    font-size: 24px;
+    font-weight: 600;
+    height: 100%;
+    line-height: 1.625rem;
+    margin: 0;
+    min-height: 28px;
+    overflow: hidden;
+}
+
+
+.cartas-beneficios p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #6a6a6a;
+    word-break: break-word;
+}
+
+.cartas-beneficios i{
+    background: #f0eafc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 19px;
+    width: 62px;
+    height: 62px;
+    color: #360c72;
+}
+
+
+.carta-costos-bajos, .carta-acreditar, .carta-promos{
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border-radius: 16px;
+    gap: 16px;
+    transition: transform 0.6s ease;
+
+    padding: 24px;
+    
+}
+
+
+.carta-acreditar:hover, .carta-costos-bajos:hover, .carta-promos:hover{
+    transform: translateY(-8px);
+}
+
+.historias-que-vuelan-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 40px;
+    margin: 0 auto;
+    max-width: 1000px;
+
+    border-radius: 32px;
+    background-color: #360c72;
+}
+
+.historias-que-vuelan{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.historias-que-vuelan h3{
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 2rem;
+}
+
+
+.historias-que-vuelan p{
+    color: white;
+    font-size: 18px;
+}
+
+.boton-conocer-mas button{
+    border: 1px solid var(--color-violeta);
+    border-radius: 50px;
+    color: var(--color-violeta);
+    background-color: var(--color-blanco);
+    border: transparent;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0px 4px;
+    padding: 10px 32px;
+    min-height: 43px;
+    min-width: 192px;
+
+    transition: 0.35s;
+}
+
+.boton-conocer-mas button:hover{
+    background-color: black;
+    color: white;
+}
+
+/*-------------------------------MAIN-----SECCION-COBRA-COMO-QUERES---------------------------------*/
+
+
+.titulo-cobra-como-queres h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #2b2b2b;
+
+    margin-top: 80px;
+    margin-bottom: 60px; 
+}
+
+.tarjetas-cobros{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 42px;
+}
+
+.cobro-qr, .cobro-terminal{
+    display: flex;
+    flex-direction: row; 
+    align-items: stretch;
+    justify-content: space-between;
+
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+
+    border-radius: 32px;
+
+    background-color: white;
+    padding: 20px 10px; 
+
+}
+
+.qr-texto h2, .terminal-texto h2{
+    font-size: 24px;
+    line-height: 2rem;
+    font-weight: 600;
+    letter-spacing: -.045em;
+}
+
+.qr-texto p, .terminal-texto p{
+    color: #2b2b2b;
+    font-size: 18px;
+    line-height: 1.5;
+    font-family: var(--font-principal);
+    font-weight: 400;
+    word-break: break-word;
+
+    max-width: 520px;
+}
+
+.qr-texto, .terminal-texto{
+    display: flex;
+    flex-direction: column;
+
+    padding: 38px 22px;
+    width: 60%;
+    gap: 45px;
+    background-color: white;
+    
+}
+
+.imagen-terminal, .imagen-qr{
+    background-color: white;
+}
+
+.qr-texto-parrafo, .terminal-texto-parrafo{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.qr-boton button, .terminal-boton button{
+    color: #3b0c82;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 700;
+    background-color: transparent;
+    border: transparent;
+    border-radius: 50px;
+}
+
+.qr-boton button:hover, .terminal-boton button:hover{
+    text-decoration: underline;
+    text-decoration-color: var(--color-violeta);
+}
+
+.imagen-qr img, .imagen-terminal img{
+    transition: 0.5s;
+}
+
+.imagen-qr img:hover, .imagen-terminal img:hover{
+    transform: scale(1.08);
+}
+
+
+/*-------------------------------------------FOOTER---------------------------------------------*/
+
+.logo-footer-mobile{
+    display: none;
+}
+
+footer{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin-top: 70px;
+    padding-bottom: 70px;
+    padding-top: 40px;
+}
+
+.logo-footer img{
+    margin-bottom: 8px;
+}
+
+.lista-cobros-container, .lista-beneficios-container, .lista-interesar-container {
+    margin-top: 56px;
+}
+
+ul{
+    list-style: none;
+    
+}
+
+.listas-footer{
+    display: flex;
+    flex-direction: row;
+    gap: 120px;
+
+    justify-content: center;
+    align-items: flex-start;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.lista-nave-container{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.listas-footer h3{
+    font-size: 16px;
+    margin: 8px 0;
+    font-weight: 700;
+    line-height: 1.5rem;
+}
+
+.listas-footer li{
+    font-size: 14px;
+    margin: 8px 0;
+    font-weight: 400;
+    line-height: 1.5rem;
+    text-decoration: none;
+}
+
+.listas-footer li:hover{
+    color: var(--color-violeta);
+    text-decoration: underline;
+    text-decoration-color: var(--color-violeta);
+    cursor: pointer;
+}
+
+
+/*-------------------------------ADAPTACION-MOBILE------------------------------------*/
+
+@media screen and (max-width: 1025px) {
+
+        /*-----------------header-mobile--------------*/
+    
+    .header-desktop-container{
+        display: none;
+        
+    }
+
+    header{
+        position: sticky;
+        top: 0;
+        z-index: 1001;
+    }
+
+    .header-mobile-container{
+        display: block;
+        width: 100%;
+        position: sticky;
+        top: 0;
+        z-index: 1001;
+        background: white;
+        border-bottom: 1px solid #e7eaed;
+    }
+
+    .header-mobile{
+        position: relative;
+        width: 100%;
+        height: 72px;
+    }
+
+    .icono-menu{
+        position: absolute;
+        left: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 32px;
+    }
+
+    .imagen-logo-header-mobile{
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .imagen-logo-header-mobile img{
+        height: 32px;
+        display: block;
+    }
+
+    /*---------------main-mobile-vuelo-negocio--------------*/
+
+    .titulo-bienvenida h1{
+        text-align: center;
+        font-size: 36px;
+    }
+    
+    .cartas-beneficios-container{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .cartas-beneficios{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        width: 100%;
+        padding: 0px 32px;
+    }
+
+    .historias-que-vuelan-container{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        max-width: 100%;
+        margin: 0 16px;
+        padding: 24px; 
+
+    }
+
+    .historias-que-vuelan{
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 90%;
+        align-items: flex-start;
+    }
+
+    .historias-que-vuelan h3{
+        font-size: 22px;
+        margin: 0;
+    }
+
+    .historias-que-vuelan p{
+        font-size: 16px;
+        margin: 0;
+    }
+
+
+    .boton-conocer-mas{
+        width: 100%;
+    }
+
+    .boton-conocer-mas button{
+        display: block;
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    /*---------------main mobile--cobra-como-queres--------------*/
+
+    .cobro-qr, .cobro-terminal{
+        display: flex;
+        flex-direction: column;
+        padding: 24px;
+        gap: 24px;
+    }
+
+    .qr-texto, .terminal-texto{
+        width: 100%;
+    }
+
+    .cobro-qr, .imagen-qr{
+        order: -1;
+    }
+
+    .qr-texto h2,
+    .terminal-texto h2 {
+        font-size: 26px;
+    }
+
+    .qr-texto p,
+    .terminal-texto p{
+        font-size: 20px;
+        line-height: 1.5;
+    }
+
+    .terminal-boton button, .qr-boton button{
+        font-size: 18px;
+    }
+
+    /*-----------------------------MOBILE-FOOTER-----------------------------------------*/
+
+    .logo-footer{
+        display: none;
+    }
+
+    .logo-footer-mobile{
+        display: flex;
+        align-items: center;
+    }
+
+
+    .listas-footer{
+        display: flex;
+        flex-wrap: wrap; /*para poner esto me ayudó la inteligencia aritficial. Al no saber como poner el orden que siga la imagen solo con css, habia pensado en modificar el html del footer, para facilitar el armado correspondiente. Antes de hacer esto, decidi preguntarle a la IA y me brindó esta solución que me ahorró un poco mas de trabajo*/
+        justify-content: center;
+        gap: 32px;
+    }
+
+    .lista-nave-container,
+    .lista-cobros-container,
+    .lista-beneficios-container,
+    .lista-interesar-container{
+        width: 40%;
+    }
+
+    .lista-cobros-container,
+    .lista-beneficios-container,
+    .lista-interesar-container {
+        margin-top: 0px;
+    }
+
+}
