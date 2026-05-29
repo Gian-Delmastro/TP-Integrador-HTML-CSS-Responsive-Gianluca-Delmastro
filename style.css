@@ -16,7 +16,7 @@
 
 body{
     font-family: var(--font-principal);
-    background-color: #fcfbff;
+    background-color: #f3f2fa;
     
 }
 
@@ -177,7 +177,7 @@ main{
     align-items: stretch;
     justify-content: center;
 
-    background-color: #fcfbff;
+    background-color: #f3f2fa;
 }
 
 .cartas-beneficios h2{
